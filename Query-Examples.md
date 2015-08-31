@@ -7,7 +7,7 @@ PREFIX res: <http://it.dbpedia.org/resource/>
 * All the soccer players who participated to some competition and when
 ```
 SELECT ?player ?competition ?when
-FROM <http://it.dbpedia.org/fact-extraction/supervised>
+FROM <http://it.dbpedia.org/fact-extraction/unsupervised>
 WHERE
 {
     ?player dbo:careerStation ?activity .
