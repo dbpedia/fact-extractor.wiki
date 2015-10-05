@@ -1,4 +1,4 @@
-### N.B. All the queries use the following namespace prefixes preamble
+### N.B. use the following namespace prefixes
 ```
 PREFIX dbo: <http://dbpedia.org/ontology/>
 PREFIX fact: <http://dbpedia.org/fact-extraction/>
