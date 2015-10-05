@@ -1,3 +1,6 @@
+# Gold Standard
+[This file](../../blob/master/resources/gold-standard.final).
+
 # Unsupervised
 Classification | Precision | Recall | F1
 ------------ | ------------- | ------------ | -------------
