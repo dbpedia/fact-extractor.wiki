@@ -1,1 +1,1 @@
-Welcome to the fact-extractor wiki!
+Nothing special to say here, please have a look at the specific pages.
